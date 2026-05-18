@@ -1,8 +1,8 @@
-use macroquad::prelude::*;
+use macroquad::window;
 
 #[macroquad::main("Macroquad Template")]
 async fn main() {
     loop {
-        next_frame().await
+        window::next_frame().await
     }
 }
